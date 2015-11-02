@@ -29,7 +29,9 @@ Configure ``USE_FORTRAN`` and ``USE_MPI`` depending on whether you wish to use t
 
 # Building with Everytrace
 
-1. Compile everything with ``-g`` flag.  This will not affect performance, even with various ``-O`` flags.
+1. Compile all your source code with the following flags, based on your compiler:
+  * **GCC/gfortran**: ``-g``.  (Does not affect performance of ``-O`` flags.)
+  * **Intel ifort**: ``-g -traceback``.
 
 1. Call ``everytrace_init()`` at the beginning of your program:
     ```
