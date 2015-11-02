@@ -14,3 +14,7 @@ Welcome to the EveryTrace wiki!
 2. Getting base references for all libraries.
    http://stackoverflow.com/questions/1681060/library-path-when-dynamically-loaded
 
+## References
+
+http://www.fortran-2000.com/ArnaudRecipes/CompilerTricks.html
+
