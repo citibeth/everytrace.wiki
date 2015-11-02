@@ -4,7 +4,7 @@
 # Prerequisites
 
 1. Macintosh
-1. GNU Compilers.  Fortran (optional)
+1. GNU Compilers, Fortran optional.  This should compile on other compilers, but has not yet been tested with them.
 1. OpenMPI (optional)
 1. Python 2.7 or 3
 
