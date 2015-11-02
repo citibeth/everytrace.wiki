@@ -3,9 +3,12 @@
 
 # Prerequisites
 
+1. Macintosh
 1. GNU Compilers.  Fortran (optional)
 1. OpenMPI (optional)
 1. Python 2.7 or 3
+
+It should not be hard to port Everytrace to other Unixes, other compilers and other MPI libraries.
 
 # Installation
 
